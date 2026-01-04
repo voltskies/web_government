@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kabupaten Pemalang</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="logokab_pml.png"> 
+</head>
+
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <img src="logokab_pml.png" alt="Logo Kab Pemalang" />
+        <span class="logo-text">Kabupaten Pemalang</span>
+      </div>
+
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+      <label for="menu-toggle" class="menu-icon">☰</label>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#layanan">Layanan</a></li>
+        <li><a href="#structure">Struktur</a></li>
+        <li><a href="#artikel">Artikel</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-inner">
+        <h1>Kabupaten Pemalang</h1>
+        <p class="tagline">Pemalang melangkah IKHLAS, kepercayaan publik merupakan prioritas.</p>
+      </div>
+    </section>
+    
+    <section id="about" class="about">
+      <div class="container">
+        <h2>About</h2>
+        <div class="about-container">
+          <div class="about-text">
+            <p><b>Kabupaten Pemalang</b> merupakan daerah dengan posisi strategis di wilayah Pantura Jawa Tengah,
+            yang membentang dari dataran rendah subur di utara hingga kawasan pegunungan yang sejuk di lereng Gunung Slamet.
+            Keberagaman topografi ini menjadikan Pemalang kaya akan potensi di sektor pertanian dan memilki destinasi wisata alam serta bahari.
+            Seluruh roda pemerintahan dan pelayanan publik di Pemalang dijalankan berdasarkan prinsip IKHLAS (Indah, Komunikatif, Hijau, Lancar, Aman, Sehat),
+            yang berfungsi sebagai etos kerja untuk menghadirkan tata kelola pemerintahan yang akuntabel, tulus, dan transparan.
+            Melalui komitmen pada IKHLAS, Pemalang terus berupaya meningkatkan kualitas hidup warganya, mempertahankan warisan budaya unik
+            sekaligus mendorong pertumbuhan ekonomi yang merata dan berkelanjutan.</p>
+          </div>
+          <div class="about-img">
+            <img src="tugu_pml.jpeg" alt="Tugu Pemalang">
+          </div>
+        </div>
+      </div>
+    </section>
+
+   <section id="layanan" class="layanan">
+    <div class="container">
+        <h2>Layanan</h2>
+        <div class="layanan-list">
+            <div class="layanan-item">
+                <a href="https://dinaspmptsp.pemalangkab.go.id/" target="_blank" class="layanan-link">
+                    <h3>Administrasi publik</h3>
+                    <p>Mengelola dokumen kependudukan, perizinan, dan legalitas usaha warga.</p>
+                </a>
+            </div>
+            <div class="layanan-item">
+                <a href="https://dinsoskbpp-pemalang.com/index.php" target="_blank" class="layanan-link">
+                    <h3>Kesejahteraan & Sosial</h3>
+                    <p>Menyediakan layanan kesehatan, pendidikan, dan berbagai bantuan sosial masyarakat.</p>
+                </a>
+            </div>
+            <div class="layanan-item">
+                <a href="https://sidekem.pemalangkab.go.id/" target="_blank" class="layanan-link">
+                    <h3>Infrastruktur & Lingkungan</h3>
+                    <p>Mengurus izin pembangunan, tata ruang, dan pengelolaan lingkungan hidup daerah.</p>
+                    </a>
+            </div>
+            <div class="layanan-item">
+                <a href="https://satudata.pemalangkab.go.id/" target="_blank" class="layanan-link">
+                    <h3>Informasi & Aspirasi</h3>
+                    <p>Menjamin transparansi data publik, regulasi, dan memproses pengaduan warga.</p>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <section id="structure" class="structure">
+      <div class="container">
+        <h2>Pimpinan Kabupaten Pemalang</h2>
+        <div class="structure-grid">
+          <div class="structure-item">
+            <img src="pml_bup.jpg" alt="Foto Bupati">
+            <span class="jabatan" data-tooltip="Anom Widiyantoro, S.E., M.M">Bupati</span>
+          </div>
+          <div class="structure-item">
+            <img src="pml_wabup.jpg" alt="Foto Wakil Bupati">
+            <span class="jabatan" data-tooltip="Nurkholes, S.H., M.Si.">Wakil Bupati</span>
+          </div>
+          <div class="structure-item">
+            <img src="pml_sekda.jpg" alt="Foto Sekretaris Daerah">
+            <span class="jabatan" data-tooltip="Heriyanto, S.Pd., M.Si.">Sekretaris Daerah</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Artikel Section -->
+<section id="artikel" class="artikel">
+  <h2>Artikel</h2>
+
+  <!-- Radio Buttons -->
+  <input type="radio" name="artikel" id="art1" checked>
+  <input type="radio" name="artikel" id="art2">
+  <input type="radio" name="artikel" id="art3">
+  <input type="radio" name="artikel" id="art4">
+  <input type="radio" name="artikel" id="art5">
+  <input type="radio" name="artikel" id="art6">
+  <input type="radio" name="artikel" id="art7">
+
+  <div class="artikel-container">
+    <!-- Artikel 1 -->
+    <div class="artikel-item" id="artikel1">
+      <h3>Pemalang: Gerbang Pesona Pesisir dan Pegunungan Jawa Tengah</h3>
+      <p class="abstrak">Pemalang dikenal dengan moto "IKHLAS", singkatan filosofis yang menjadi identitas warganya.</p>
+      <div class="full-content">
+        <p>Moto "IKHLAS" (Indah, Komunikatif, Hijau, Lancar, Aman, Sehat) bukan sekadar slogan, melainkan cerminan
+          dari semarang warganya. Anda akan menemukan keramahan tulus yang memandu setiap interaksi. Secara geografis, Pemalang adalah harta karun:
+          Di utara, ada Pantai Widuri yang legendaris, tempat sempurna untuk menikmati matahari terbenam.
+          Sementara di selatan, lereng Gunung Slamet menyuguhkan udara segar dan pemandangan memukau.
+          Pemalang adalah pintu gerbang yang siap menyambut anda dengan hati terbuka dan pesona alam yang tak terlupakan.
+        </p>
+      </div>
+    </div>
+
+    <!-- Artikel 2 -->
+    <div class="artikel-item" id="artikel2">
+      <h3>Menjelajahi Kuliner Pemalang yang Kaya dan Otentik</h3>
+      <p class="abstrak">Perjalanan ke Pemalang tak lengkap tanpa mencicipi warisan kulinernya.</p>
+      <div class="full-content">
+        <p>Icon kuliner yang paling terkenal di Pemalang adalah Nasi Grombyang. Hidangan nasih berkuah kental berwarna coklat kehitaman
+          dengan potongan daging kerbau atau sapi yang disajikan dengan cara unik hingga bergoyang (grombyang).
+          Tak kalah menarik, ada Sate Loso, sate daging kerbau yang diolah dengan bumbu spesial dan disajikan dengan kuah
+          kacang pedas yang menggugah selera. Setiap suapan di Pemalang adalah cerita tentang warisan dan ketulusan daerah.
+        </p>
+      </div>
+    </div>
+
+    <!-- Artikel 3 -->
+    <div class="artikel-item" id="artikel3">
+      <h3>Lima Destinasi Utama Pemalang yang Wajib Dikunjungi</h3>
+      <p class="abstrak">Destinasi utama Pemalang menawarkan keragaman alam.</p>
+      <div class="full-content">
+        <p>Pemalang menawarkan spektrum wisata yang lengkap. 5 Destinasi yang tak boleh dilewatkan yaitu 1.Pantai Widuri: Tempat yang sempurna untuk bersantai,
+          2.Bukit Tangkeban: Destinasi healing di lereng Gunung Slamet dengan spot-spot fotonya, 3.Kampoeng Teh Semugih: Hamparan kebun teh hijau yang menyegarkan mata,
+          4.Curug Bengkawah: Air terjun kembar yang menawan, ideal untuk pecinta alam, 5.Gunung Gajah: Tracking singkat dengan bentuk gunung yang unik, cocok bagi pendaki pemula .
+        </p>
+      </div>
+    </div>
+
+    <!-- Artikel 4 -->
+    <div class="artikel-item" id="artikel4">
+      <h3>Pemalang, Penyangga Pangan Jawa Tengah</h3>
+      <p class="abstrak">Pemalang adalah salah satu lumbung pangan utama di Jawa Tengah, khususnya dalam komoditas beras.</p>
+      <div class="full-content">
+        <p>Di balik pesona wisatanya, Pemalang adalah benteng ketahanan pangan. Dengan ribuan hektar lahan sawah yang subur,
+          kabupaten ini secara konsisten menjadi produsen beras utama di provinsi ini. Dedikasi para petani Pemalang, yang didukung oleh
+          program pertanian modern dan irigasi yang baik, menghasilkan panen dengan produktivitas tinggi. Hal ini yang menjadikan Pemalang
+          bukan hanya indah, tetapi juga esensial dalam menjaga kedaulatan pangan Indonesia.
+        </p>
+      </div>
+    </div>
+
+    <!-- Artikel 5 -->
+    <div class="artikel-item" id="artikel5">
+      <h3>Kekuatan Budaya dan Tradisi Khas Kabupaten Pemalang yang Memikat</h3>
+      <p class="abstrak">Pemalang adalah rumah bagi warisan budaya yang hidup yang menjadi daya tarik kultural</p>
+      <div class="full-content">
+        <p>Kunjungan ke Pemalang adalah kesempatan untuk menyaksikan kebudayaan Jawa yang masih dijaga keasliannya.
+          Salah satu yang paling terkenal adalah kesenian Sintren, sebuah tarian rakyat yang mengandung unsur magis
+          dan sering dipentaskan dalam berbagai acara. Sedangkan di kawasan pesisir terdapat Tradisi Baritan atau sedekah laut
+          yang dilakukan oleh masyarakat nelayan sebagai ungkapan syukur atas hasil tangkapan. Keberadaan tradisi-tradisi ini membuktikan
+          bahwa masyarakat Pemalang sangat menghargai warisan leluhur.
+        </p>
+      </div>
+    </div>
+
+    <!-- Artikel 6 -->
+    <div class="artikel-item" id="artikel6">
+      <h3>Peran Masyarakat dalam Desa Wisata Pemalang</h3>
+      <p class="abstrak">Ekowisata merupakan inisiatif masyarakat lokal berkolaborasi dengan pemerintah.</p>
+      <div class="full-content">
+        <p>Model pariwisata Pemalang masa kini adalah ekowisata berbasis komunitas. Desa-desa seperti Penggarit (dengan Benowo Park)
+          dan desa-desa di lereng Gunung Slamet telah membuktikan bahwa potensi desa dapat dikelola secara madniri dan profesional.
+          Melalui Forum Desa Wisata, masyarakat secara aktif dilibatkan dalam perencanaan, pengelolaan, dan promosi.
+        </p>
+      </div>
+    </div>
+
+    <!-- Artikel 7 -->
+    <div class="artikel-item" id="artikel7">
+      <h3>Kesejukan Abadi di Lereng Gunung Slamet Pemalang</h3>
+      <p class="abstrak">Pemalang menawarkan zona pariwisata premium di kawasan dataran tinggi di kaki Gunung Slamet.</p>
+      <div class="full-content">
+        <p>Pemalang tidak hanya menawan di pesisir, tetapi juga luar biasa di pegunungan. Untuk pengalaman liburan yang memulihkan diri dan berkualitas,
+          kawasan Pulosari dan Moga jadi jawabannya. Bagi para petualang yang suka tantangan ringan mungkin bisa ke Curug Bengkawah. Anda bisa tracking sebentar
+          untuk menemukan air terjun ini, airnya jernih dan suasana alamnya masih asri. Kawasan pegunungan Pemalang menawarkan kombinasi sempurna antara keindahan alam yang murni dan
+          fasilitas yang memadai. 
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Pagination -->
+  <div class="artikel-pagination">
+    <label for="art1" class="page-number">1</label>
+    <label for="art2" class="page-number">2</label>
+    <label for="art3" class="page-number">3</label>
+    <label for="art4" class="page-number">4</label>
+    <label for="art5" class="page-number">5</label>
+    <label for="art6" class="page-number">6</label>
+    <label for="art7" class="page-number">7</label>
+  </div>
+</section>
+ 
+
+    <section id="gallery" class="gallery">
+      <div class="container">
+        <h2>Gallery</h2>
+        <div class="gallery-grid">
+          <a href="#img1" class="gallery-thumb-link"><img src="capture1.jpg" alt="Foto 1" class="gallery-thumb"></a>
+          <a href="#img2" class="gallery-thumb-link"><img src="capture2.jpeg" alt="Foto 2" class="gallery-thumb"></a>
+          <a href="#img3" class="gallery-thumb-link"><img src="capture3.jpg" alt="Foto 3" class="gallery-thumb"></a>
+          <a href="#img4" class="gallery-thumb-link"><img src="capture4.jpeg" alt="Foto 4" class="gallery-thumb"></a>
+          <a href="#img5" class="gallery-thumb-link"><img src="capture5.jpeg" alt="Foto 5" class="gallery-thumb"></a>
+          <a href="#img6" class="gallery-thumb-link"><img src="capture6.jpeg" alt="Foto 6" class="gallery-thumb"></a>
+          <a href="#img7" class="gallery-thumb-link"><img src="capture7.jpeg" alt="Foto 7" class="gallery-thumb"></a>
+          <a href="#img8" class="gallery-thumb-link"><img src="capture8.jpeg" alt="Foto 8" class="gallery-thumb"></a>
+        </div>
+      </div>
+      
+      <!-- Lightbox -->
+      <div id="img1" class="lightbox">
+        <a href="#gallery" class="close" aria-label="Tutup">&times;</a>
+        <img src="capture1.jpg" alt="Karya 1 besar" />
+        <p class="caption">Tugu Nanas, Icon kebanggaan yang menjadi penanda Kabupaten Pemalang.</p>
+      </div>
+
+      <div id="img2" class="lightbox">
+        <a href="#gallery" class="close" aria-label="Tutup">&times;</a>
+        <img src="capture2.jpeg" alt="Karya 2 besar" />
+        <p class="caption">Mengukir sejarah dan semangat Pemalang, Stadion Mochtar siap jadi saksi laga.</p>
+      </div>
+
+      <div id="img3" class="lightbox">
+        <a href="#gallery" class="close" aria-label="Tutup">&times;</a>
+        <img src="capture3.jpg" alt="Karya 3 besar" />
+        <p class="caption">Momen damai dan menenangkan hanya di Kebun Semugih.</p>
+      </div>
+
+      <div id="img4" class="lightbox">
+        <a href="#gallery" class="close" aria-label="Tutup">&times;</a>
+        <img src="capture4.jpeg" alt="Karya 4 besar" />
+        <p class="caption">Sambut gemuruh air jernih dari Curug Bengkawah.</p>
+      </div>
+
+      <div id="img5" class="lightbox">
+        <a href="#gallery" class="close" aria-label="Tutup">&times;</a>
+        <img src="capture5.jpeg" alt="Karya 5 besar" />
+        <p class="caption">Festival Wong Gunung (FWG) merayakan kesuburan tanah dan air di Pemalang.</p>
+      </div>
+
+      <div id="img6" class="lightbox">
+        <a href="#gallery" class="close" aria-label="Tutup">&times;</a>
+        <img src="capture6.jpeg" alt="Karya 6 besar" />
+        <p class="caption">Benowo Park: Sejarah berpadu dengan alam, dihidupkan lewat kearifan lokal.</p>
+      </div>
+
+      <div id="img7" class="lightbox">
+        <a href="#gallery" class="close" aria-label="Tutup">&times;</a>
+        <img src="capture7.jpeg" alt="Karya 7 besar" />
+        <p class="caption">Spot favorit di Bukit Tangkeban; di mana nuansa Jepang, Korea, Cina bertemu alam pegunungan.</p>
+      </div>
+
+      <div id="img8" class="lightbox">
+        <a href="#gallery" class="close" aria-label="Tutup">&times;</a>
+        <img src="capture8.jpeg" alt="Karya 8 besar" />
+        <p class="caption">Wajah pesisir Pemalang. Pantai Widuri menawarkan suasana ramai dan keramahan khas Pantura.</p>
+      </div>
+    </section>
+
+  
+  <section id="vid-ctc" class="video-contact-section">
+      <div class="container video-contact-wrapper">
+        <div class="video-item">
+          <iframe 
+            class="video-container"
+            width="560" 
+            height="315" 
+            src="https://www.youtube.com/embed/Dsl8n2-Ww70?si=AGDn6z5SokD-EqPD" 
+            title="YouTube video player" 
+            frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+            referrerpolicy="strict-origin-when-cross-origin" 
+            allowfullscreen>
+          </iframe>
+        </div>
+
+        <section id="contact" class="contact video-item">
+          <h2>Contact</h2>
+          <form action="https://formspree.io/f/mnnbrwda" method="POST">
+            <label>
+              Your email:
+              <input type="email" name="email">
+            </label>
+            <label>
+              Your message:
+              <textarea name="message"></textarea>
+            </label>
+            <button type="submit">Send</button>
+          </form>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <a href="https://www.instagram.com/pemkabpemalang/" target="_blank" class="ig-link">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram Logo">
+        @pemkabpemalang
+      </a>
+      <p>&copy; 2025 Kabupaten Pemalang. All rights reserved.</p>
+      <div class="social-links"></div>
+    </div>
+  </footer>
+</body>
+</html>
